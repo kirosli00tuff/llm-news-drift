@@ -505,8 +505,8 @@ PART E: PROFILE AND METADATA (FIXED HERE)
 Owner: the lead.
 
 E1. publish/profile/README.md, for the repo kirosli00tuff/kirosli00tuff:
-- two lines on who Kiros is: UBC Mechanical Engineering, fourth year
-  `[KIROS: confirm]`. No location, email, phone or birth date.
+- two lines on who Kiros is (bio line corrected 2026-11-26; the original
+  draft was wrong) `[KIROS: confirm]`. No location, email, phone or birth date.
 - the two main projects, one or two lines each: llm-news-drift, and
   PropExperiment drafted from its README `[KIROS: confirm]`
 - research-archive, with the number of experiments
